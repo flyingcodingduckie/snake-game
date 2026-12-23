@@ -1,0 +1,6 @@
+{
+  "name": "Serpent",
+  "description": "A smooth, modern arcade Snake game with Classic, Wrap, and Maze modes, golden bonus fruits, visual themes, and local high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
